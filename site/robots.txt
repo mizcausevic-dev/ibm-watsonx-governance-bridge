@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://watsonx.kineticgain.com/sitemap.xml
